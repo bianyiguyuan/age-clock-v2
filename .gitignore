@@ -1,0 +1,9 @@
+pretrained/
+Bestweight/
+temp_item/
+__pycache__/
+*.pth
+*.bin
+*.log
+.DS_Store
+
